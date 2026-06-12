@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio for KIM JU YEON, applicant for the HENNGE Full Stack Software Engineering Internship.">
+  <title>KIM JU YEON | Full Stack Software Engineering Portfolio</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" aria-label="Portfolio introduction">
+    <nav class="topbar" aria-label="Primary navigation">
+      <a class="mark" href="#top" aria-label="KIM JU YEON home">KJY</a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">HENNGE Full Stack Software Engineering Internship</p>
+        <h1>KIM JU YEON</h1>
+        <p class="intro">
+          Aspiring full-stack software engineer building responsive, API-driven web interfaces with
+          HTML, CSS, JavaScript, and careful attention to usability.
+        </p>
+        <div class="hero-actions" aria-label="Primary links">
+          <a class="button primary" href="#projects">
+            <i data-lucide="folder-code" aria-hidden="true"></i>
+            View Projects
+          </a>
+          <a class="button secondary" href="mailto:elinking0423@gmail.com">
+            <i data-lucide="mail" aria-hidden="true"></i>
+            Email
+          </a>
+          <a class="button ghost" href="https://github.com/juyeonkim-collab" target="_blank" rel="noreferrer">
+            <i data-lucide="github" aria-hidden="true"></i>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="band summary-band" aria-labelledby="summary-title">
+      <div class="wrap summary-grid">
+        <div>
+          <p class="section-kicker">Profile</p>
+          <h2 id="summary-title">Coursework projects focused on practical web development.</h2>
+        </div>
+        <div class="summary-copy">
+          <p>
+            My recent work centers on browser-based applications: consuming public APIs, rendering
+            dynamic content, managing user input, and designing responsive layouts that work across
+            desktop and mobile screens.
+          </p>
+          <div class="quick-stats" aria-label="Portfolio highlights">
+            <span>5 web projects</span>
+            <span>Public data APIs</span>
+            <span>Responsive UI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band projects-band" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="section-kicker">Selected Work</p>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+
+        <article class="feature-project">
+          <div class="feature-media">
+            <img src="assets/lostfound-home.png" alt="Lost item search web page home screen preview">
+          </div>
+          <div class="feature-copy">
+            <p class="project-type">Team project</p>
+            <h3>Lost Item Search with Map Navigation</h3>
+            <p>
+              A public-data web application for searching Korean police lost-item records by date,
+              region, and item category, then connecting each result to police-station location
+              lookup and Kakao Map directions.
+            </p>
+            <ul class="impact-list">
+              <li>Connected search form inputs to the Korean Police lost-item Open API.</li>
+              <li>Parsed XML responses into a clickable result table with item dates, images, names, and storage offices.</li>
+              <li>Used Kakao Maps Places search to place markers and open route navigation from selected results.</li>
+            </ul>
+            <div class="tag-row" aria-label="Lost Item Search technologies">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Public Data API</span>
+              <span>XML parsing</span>
+              <span>Kakao Maps</span>
+            </div>
+            <div class="project-actions">
+              <a class="button text-button" href="assets/lostfound-source-sanitized.zip" download>
+                <i data-lucide="download" aria-hidden="true"></i>
+                Sanitized source
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-project secondary-feature">
+          <div class="feature-media">
+            <img src="assets/travel-planner-demo.png" alt="Travel Planner presentation and country card interface preview">
+          </div>
+          <div class="feature-copy">
+            <p class="project-type">Team project</p>
+            <h3>Travel Planner</h3>
+            <p>
+              A country exploration web application that lets users browse countries, search by name,
+              filter by region, and open a detail page with country facts, live weather, maps, and
+              border-country navigation.
+            </p>
+            <ul class="impact-list">
+              <li>Built dynamic country cards from REST Countries API JSON data.</li>
+              <li>Implemented search and region filtering with client-side JavaScript state.</li>
+              <li>Designed a three-column detail layout for country info, weather, and location data.</li>
+            </ul>
+            <div class="tag-row" aria-label="Travel Planner technologies">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>REST Countries API</span>
+              <span>OpenWeatherMap</span>
+              <span>OpenStreetMap</span>
+            </div>
+            <div class="project-actions">
+              <a class="button text-button" href="assets/travel-planner-source.zip" download>
+                <i data-lucide="download" aria-hidden="true"></i>
+                Source package
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="assets/jeju-pinmap.png" alt="Jeju trip pin map with categorized colored markers">
+            <div class="project-card-body">
+              <p class="project-type">Personal utility project</p>
+              <h3>Jeju Trip Pin Map</h3>
+              <p>
+                An interactive Leaflet map created to share Jeju travel places with friends, using
+                searchable place cards, category filters, color-coded map pins, cost notes, and popup links.
+              </p>
+              <div class="tag-row">
+                <span>Leaflet</span>
+                <span>OpenStreetMap</span>
+                <span>JavaScript filtering</span>
+                <span>Responsive layout</span>
+              </div>
+              <div class="project-links">
+                <a href="assets/jeju-pinmap-source.zip" download>
+                  <i data-lucide="download" aria-hidden="true"></i>
+                  Source
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/open-api-book-search.png" alt="Open API Book Search result table preview">
+            <div class="project-card-body">
+              <p class="project-type">Individual web assignment</p>
+              <h3>Open API Book Search</h3>
+              <p>
+                A JavaScript page that sends user queries to the Open Library Search API and renders
+                returned book data in a structured table.
+              </p>
+              <div class="tag-row">
+                <span>JavaScript</span>
+                <span>Open API</span>
+                <span>Form handling</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/js-dialog-table.png" alt="JavaScript dialog table interaction preview">
+            <div class="project-card-body">
+              <p class="project-type">JavaScript UI exercise</p>
+              <h3>Interactive Table and Dialogs</h3>
+              <p>
+                A small browser interaction exercise using DOM events, prompt dialogs, calculations,
+                hover styling, and summary rendering.
+              </p>
+              <div class="tag-row">
+                <span>DOM events</span>
+                <span>HTML table</span>
+                <span>CSS hover states</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="band skills-band" id="skills" aria-labelledby="skills-title">
+      <div class="wrap skills-layout">
+        <div>
+          <p class="section-kicker">Capabilities</p>
+          <h2 id="skills-title">What I can contribute</h2>
+          <p>
+            I am growing through hands-on web coursework and team projects, with a focus on clear
+            front-end implementation and API-connected user flows.
+          </p>
+        </div>
+        <div class="skill-columns">
+          <div>
+            <h3>Frontend</h3>
+            <p>Semantic HTML, responsive CSS, JavaScript DOM manipulation, form input handling.</p>
+          </div>
+          <div>
+            <h3>Data and APIs</h3>
+            <p>Fetch API, JSON rendering, public API integration, error states, client-side filtering.</p>
+          </div>
+          <div>
+            <h3>Workflow</h3>
+            <p>Team project delivery, presentation materials, demo recording, GitHub-based sharing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band contact-band" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-layout">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">Available for internship review.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:elinking0423@gmail.com">
+            <i data-lucide="mail" aria-hidden="true"></i>
+            elinking0423@gmail.com
+          </a>
+          <a class="button secondary dark" href="https://github.com/juyeonkim-collab" target="_blank" rel="noreferrer">
+            <i data-lucide="github" aria-hidden="true"></i>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>KIM JU YEON</span>
+      <span>Full Stack Software Engineering Internship Portfolio</span>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
